@@ -1,0 +1,129 @@
+{
+  "source": "test_images/img1_street.jpg",
+  "frame_index": 0,
+  "image_width": 800,
+  "image_height": 640,
+  "inference_time_ms": 55.26,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.91,
+      "bbox": {
+        "x1": 82.0,
+        "y1": 318.0,
+        "x2": 127.0,
+        "y2": 480.0,
+        "width": 45.0,
+        "height": 162.0,
+        "centre_x": 104.5,
+        "centre_y": 399.0
+      },
+      "track_id": null
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.88,
+      "bbox": {
+        "x1": 262.0,
+        "y1": 322.0,
+        "x2": 307.0,
+        "y2": 482.0,
+        "width": 45.0,
+        "height": 160.0,
+        "centre_x": 284.5,
+        "centre_y": 402.0
+      },
+      "track_id": null
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.85,
+      "bbox": {
+        "x1": 502.0,
+        "y1": 315.0,
+        "x2": 547.0,
+        "y2": 475.0,
+        "width": 45.0,
+        "height": 160.0,
+        "centre_x": 524.5,
+        "centre_y": 395.0
+      },
+      "track_id": null
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.79,
+      "bbox": {
+        "x1": 682.0,
+        "y1": 320.0,
+        "x2": 727.0,
+        "y2": 480.0,
+        "width": 45.0,
+        "height": 160.0,
+        "centre_x": 704.5,
+        "centre_y": 400.0
+      },
+      "track_id": null
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.93,
+      "bbox": {
+        "x1": 120.0,
+        "y1": 378.0,
+        "x2": 300.0,
+        "y2": 460.0,
+        "width": 180.0,
+        "height": 82.0,
+        "centre_x": 210.0,
+        "centre_y": 419.0
+      },
+      "track_id": null
+    },
+    {
+      "class_id": 2,
+      "class_name": "car",
+      "confidence": 0.9,
+      "bbox": {
+        "x1": 450.0,
+        "y1": 368.0,
+        "x2": 650.0,
+        "y2": 458.0,
+        "width": 200.0,
+        "height": 90.0,
+        "centre_x": 550.0,
+        "centre_y": 413.0
+      },
+      "track_id": null
+    },
+    {
+      "class_id": 67,
+      "class_name": "cell phone",
+      "confidence": 0.62,
+      "bbox": {
+        "x1": 95.0,
+        "y1": 375.0,
+        "x2": 115.0,
+        "y2": 395.0,
+        "width": 20.0,
+        "height": 20.0,
+        "centre_x": 105.0,
+        "centre_y": 385.0
+      },
+      "track_id": null
+    }
+  ],
+  "model_name": "yolov8n.pt",
+  "confidence_threshold": 0.5,
+  "detection_count": 7,
+  "class_counts": {
+    "person": 4,
+    "car": 2,
+    "cell phone": 1
+  }
+}

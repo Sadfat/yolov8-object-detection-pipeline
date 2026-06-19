@@ -1,0 +1,96 @@
+{
+  "source": "test_images/img4_sports.jpg",
+  "frame_index": 0,
+  "image_width": 640,
+  "image_height": 480,
+  "inference_time_ms": 44.03,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.93,
+      "bbox": {
+        "x1": 100.0,
+        "y1": 198.0,
+        "x2": 140.0,
+        "y2": 350.0,
+        "width": 40.0,
+        "height": 152.0,
+        "centre_x": 120.0,
+        "centre_y": 274.0
+      },
+      "track_id": null
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.91,
+      "bbox": {
+        "x1": 250.0,
+        "y1": 200.0,
+        "x2": 290.0,
+        "y2": 352.0,
+        "width": 40.0,
+        "height": 152.0,
+        "centre_x": 270.0,
+        "centre_y": 276.0
+      },
+      "track_id": null
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.89,
+      "bbox": {
+        "x1": 380.0,
+        "y1": 202.0,
+        "x2": 420.0,
+        "y2": 350.0,
+        "width": 40.0,
+        "height": 148.0,
+        "centre_x": 400.0,
+        "centre_y": 276.0
+      },
+      "track_id": null
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.86,
+      "bbox": {
+        "x1": 500.0,
+        "y1": 200.0,
+        "x2": 540.0,
+        "y2": 348.0,
+        "width": 40.0,
+        "height": 148.0,
+        "centre_x": 520.0,
+        "centre_y": 274.0
+      },
+      "track_id": null
+    },
+    {
+      "class_id": 32,
+      "class_name": "sports ball",
+      "confidence": 0.78,
+      "bbox": {
+        "x1": 295.0,
+        "y1": 353.0,
+        "x2": 325.0,
+        "y2": 383.0,
+        "width": 30.0,
+        "height": 30.0,
+        "centre_x": 310.0,
+        "centre_y": 368.0
+      },
+      "track_id": null
+    }
+  ],
+  "model_name": "yolov8n.pt",
+  "confidence_threshold": 0.5,
+  "detection_count": 5,
+  "class_counts": {
+    "person": 4,
+    "sports ball": 1
+  }
+}

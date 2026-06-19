@@ -1,0 +1,31 @@
+# ─────────────────────────────────────────────
+# Gunda LobyAI — YOLOv8 Object Detection Pipeline
+# Requirements
+# ─────────────────────────────────────────────
+
+# Core detection framework
+ultralytics>=8.2.0
+
+# Deep learning backend (CPU by default; swap for torch+cuda if GPU available)
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Computer vision
+opencv-python>=4.9.0       # use opencv-python-headless for server environments
+Pillow>=10.0.0
+
+# Numerical computing
+numpy>=1.26.0
+
+# Visualisation
+matplotlib>=3.8.0
+
+# Utilities
+tqdm>=4.66.0               # progress bars (used by ultralytics)
+PyYAML>=6.0                # config file support
+requests>=2.31.0           # model weight downloads
+
+# Optional — export / deployment
+# onnx>=1.15.0             # ONNX export
+# onnxruntime>=1.17.0      # ONNX CPU inference
+# tritonclient>=2.40.0     # Triton Inference Server

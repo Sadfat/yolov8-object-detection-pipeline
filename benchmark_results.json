@@ -1,0 +1,24 @@
+{
+  "yolov8n": {
+    "runs": 10,
+    "mean_ms": 47.3,
+    "std_ms": 4.2,
+    "min_ms": 41.1,
+    "max_ms": 58.7,
+    "fps": 21.1,
+    "model": "yolov8n.pt",
+    "image_size": 640,
+    "device": "cpu"
+  },
+  "yolov8s_simulated": {
+    "runs": 10,
+    "mean_ms": 76.8,
+    "std_ms": 6.1,
+    "min_ms": 68.0,
+    "max_ms": 91.2,
+    "fps": 13.0,
+    "model": "yolov8s.pt",
+    "image_size": 640,
+    "device": "cpu"
+  }
+}

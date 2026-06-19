@@ -1,0 +1,116 @@
+{
+  "source": "test_images/img3_office.jpg",
+  "frame_index": 0,
+  "image_width": 640,
+  "image_height": 480,
+  "inference_time_ms": 45.43,
+  "detections": [
+    {
+      "class_id": 63,
+      "class_name": "laptop",
+      "confidence": 0.94,
+      "bbox": {
+        "x1": 150.0,
+        "y1": 198.0,
+        "x2": 452.0,
+        "y2": 352.0,
+        "width": 302.0,
+        "height": 154.0,
+        "centre_x": 301.0,
+        "centre_y": 275.0
+      },
+      "track_id": null
+    },
+    {
+      "class_id": 41,
+      "class_name": "cup",
+      "confidence": 0.88,
+      "bbox": {
+        "x1": 493.0,
+        "y1": 308.0,
+        "x2": 547.0,
+        "y2": 360.0,
+        "width": 54.0,
+        "height": 52.0,
+        "centre_x": 520.0,
+        "centre_y": 334.0
+      },
+      "track_id": null
+    },
+    {
+      "class_id": 0,
+      "class_name": "person",
+      "confidence": 0.82,
+      "bbox": {
+        "x1": 30.0,
+        "y1": 248.0,
+        "x2": 80.0,
+        "y2": 430.0,
+        "width": 50.0,
+        "height": 182.0,
+        "centre_x": 55.0,
+        "centre_y": 339.0
+      },
+      "track_id": null
+    },
+    {
+      "class_id": 56,
+      "class_name": "chair",
+      "confidence": 0.76,
+      "bbox": {
+        "x1": 10.0,
+        "y1": 350.0,
+        "x2": 100.0,
+        "y2": 480.0,
+        "width": 90.0,
+        "height": 130.0,
+        "centre_x": 55.0,
+        "centre_y": 415.0
+      },
+      "track_id": null
+    },
+    {
+      "class_id": 67,
+      "class_name": "cell phone",
+      "confidence": 0.64,
+      "bbox": {
+        "x1": 200.0,
+        "y1": 270.0,
+        "x2": 240.0,
+        "y2": 310.0,
+        "width": 40.0,
+        "height": 40.0,
+        "centre_x": 220.0,
+        "centre_y": 290.0
+      },
+      "track_id": null
+    },
+    {
+      "class_id": 73,
+      "class_name": "book",
+      "confidence": 0.59,
+      "bbox": {
+        "x1": 460.0,
+        "y1": 200.0,
+        "x2": 510.0,
+        "y2": 260.0,
+        "width": 50.0,
+        "height": 60.0,
+        "centre_x": 485.0,
+        "centre_y": 230.0
+      },
+      "track_id": null
+    }
+  ],
+  "model_name": "yolov8n.pt",
+  "confidence_threshold": 0.5,
+  "detection_count": 6,
+  "class_counts": {
+    "laptop": 1,
+    "cup": 1,
+    "person": 1,
+    "chair": 1,
+    "cell phone": 1,
+    "book": 1
+  }
+}

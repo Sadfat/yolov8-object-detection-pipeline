@@ -1,0 +1,33 @@
+[
+  {
+    "threshold": 0.3,
+    "detection_count": 9,
+    "class_counts": {
+      "person": 4,
+      "car": 2,
+      "cell phone": 1,
+      "bicycle": 1,
+      "backpack": 1
+    },
+    "inference_time_ms": 45.2
+  },
+  {
+    "threshold": 0.5,
+    "detection_count": 7,
+    "class_counts": {
+      "person": 4,
+      "car": 2,
+      "cell phone": 1
+    },
+    "inference_time_ms": 46.8
+  },
+  {
+    "threshold": 0.7,
+    "detection_count": 5,
+    "class_counts": {
+      "person": 4,
+      "car": 1
+    },
+    "inference_time_ms": 44.9
+  }
+]
